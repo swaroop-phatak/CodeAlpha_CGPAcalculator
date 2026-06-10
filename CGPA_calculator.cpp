@@ -27,7 +27,7 @@ int main() {
 
     float cgpa = totalGradePoints/totalCredits;
 
-    cout<< "\n--- Course Summary ---\n";
+    cout<< "\n---- Course Summary ----\n";
     for(int  i =0;i<n;i++){
         cout<<"Course "<<i+1<<" : Grade = "<<grades[i]<<"  Credit Hours = "<<credit_hours[i]<<endl;
     }
